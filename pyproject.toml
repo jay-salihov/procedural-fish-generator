@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "procedural-fish-geometry"
+version = "0.1.0"
+description = "Rendering-agnostic 2D geometry primitives for procedural fish generation."
+requires-python = ">=3.10"
+# The geometry package is pure standard library. pygame belongs to the app
+# (fish_app), not the library — see requirements.txt.
+dependencies = []
+
+[project.optional-dependencies]
+# Install with:  pip install -e ".[dev]"
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["geometry"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

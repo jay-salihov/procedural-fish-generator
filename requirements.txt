@@ -1,0 +1,3 @@
+# Runtime dependencies for the fish_app pygame application.
+# The geometry package itself has no third-party dependencies.
+pygame

@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Generated preview output
+previews/
+fish_app/previews/
+
+# OS / editor cruft
+.DS_Store
+*.swp
